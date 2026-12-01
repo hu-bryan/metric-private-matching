@@ -1,7 +1,6 @@
 # Matching Under Metric Privacy
 
-Reusable Python mechanisms and reproducible experiments for **Matching Under
-Metric Privacy**, by Hongyi B. Hu, Dung Nguyen, and M. Amin Rahimian.
+Reusable Python mechanisms and reproducible experiments for [**Matching Under Metric Privacy**, by Hongyi B. Hu, Dung Nguyen, and M. Amin Rahimian](https://arxiv.org/abs/2611.31208).
 
 The library matches `n` private points to `n` fixed public points in Euclidean
 space. The experiment commands reproduce the sixteen benchmark comparisons,
